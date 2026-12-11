@@ -1,0 +1,18 @@
+{
+  "name": "Minha Lista",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "minhalista",
+      "name": "Minha Lista",
+      "description": "Toca os links que eu cadastrei no arquivo lista.json",
+      "version": "1.0.0",
+      "author": "doctorwhocr162-ui",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/minhalista.js",
+      "enabled": true,
+      "formats": ["mp4", "m3u8"],
+      "contentLanguage": ["pt"]
+    }
+  ]
+}
